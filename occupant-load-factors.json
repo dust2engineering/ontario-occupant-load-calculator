@@ -1,0 +1,186 @@
+{
+  "source": "Ontario Building Code (2024), Division B, Table 3.1.17.1. - Occupant Load",
+  "note": "Area per person in square metres. Occupant load per zone = ceiling(area / factor), summed over zones. Fixed seats: occupant load = number of seats. Dwelling units: 2 persons per sleeping room.",
+  "uses": [
+    {
+      "id": "fixed-seats",
+      "use": "Assembly - space with fixed seats",
+      "area_per_person_sqm": null,
+      "input": "seats"
+    },
+    {
+      "id": "non-fixed-seats",
+      "use": "Assembly - space with non-fixed seats",
+      "area_per_person_sqm": 0.75,
+      "input": "area"
+    },
+    {
+      "id": "non-fixed-seats-tables",
+      "use": "Assembly - space with non-fixed seats and tables",
+      "area_per_person_sqm": 0.95,
+      "input": "area"
+    },
+    {
+      "id": "standing-space",
+      "use": "Assembly - standing space",
+      "area_per_person_sqm": 0.4,
+      "input": "area"
+    },
+    {
+      "id": "stadia",
+      "use": "Assembly - stadia and grandstands",
+      "area_per_person_sqm": 0.6,
+      "input": "area"
+    },
+    {
+      "id": "stage",
+      "use": "Assembly - stages for theatrical performances",
+      "area_per_person_sqm": 0.75,
+      "input": "area"
+    },
+    {
+      "id": "bowling-pool",
+      "use": "Assembly - bowling alleys, pool and billiard rooms",
+      "area_per_person_sqm": 9.3,
+      "input": "area"
+    },
+    {
+      "id": "classrooms",
+      "use": "Assembly - classrooms",
+      "area_per_person_sqm": 1.85,
+      "input": "area"
+    },
+    {
+      "id": "reading-lounge",
+      "use": "Assembly - reading or writing rooms or lounges",
+      "area_per_person_sqm": 1.85,
+      "input": "area"
+    },
+    {
+      "id": "school-shops",
+      "use": "Assembly - school shops and vocational rooms",
+      "area_per_person_sqm": 9.3,
+      "input": "area"
+    },
+    {
+      "id": "school-labs",
+      "use": "Assembly - laboratories in schools",
+      "area_per_person_sqm": 4.6,
+      "input": "area"
+    },
+    {
+      "id": "dining",
+      "use": "Assembly - dining, beverage and cafeteria space",
+      "area_per_person_sqm": 1.2,
+      "input": "area"
+    },
+    {
+      "id": "b1-detention",
+      "use": "Care or detention - detention quarters (Group B, Division 1)",
+      "area_per_person_sqm": 11.6,
+      "input": "area"
+    },
+    {
+      "id": "b2-treatment",
+      "use": "Care and treatment - treatment and sleeping areas (Group B, Division 2)",
+      "area_per_person_sqm": 10.0,
+      "input": "area"
+    },
+    {
+      "id": "b3-sleeping",
+      "use": "Care - sleeping room areas (Group B, Division 3)",
+      "area_per_person_sqm": 10.0,
+      "input": "area"
+    },
+    {
+      "id": "dormitories",
+      "use": "Residential - dormitories",
+      "area_per_person_sqm": 4.6,
+      "input": "area"
+    },
+    {
+      "id": "dwelling-units",
+      "use": "Residential - dwelling units",
+      "area_per_person_sqm": null,
+      "input": "rooms"
+    },
+    {
+      "id": "personal-service",
+      "use": "Business and personal services - personal service shops",
+      "area_per_person_sqm": 4.6,
+      "input": "area"
+    },
+    {
+      "id": "offices",
+      "use": "Business and personal services - offices",
+      "area_per_person_sqm": 9.3,
+      "input": "area"
+    },
+    {
+      "id": "mercantile-ground",
+      "use": "Mercantile - basements and first storeys",
+      "area_per_person_sqm": 3.7,
+      "input": "area"
+    },
+    {
+      "id": "mercantile-second",
+      "use": "Mercantile - second storeys having a principal entrance from a pedestrian thoroughfare or a parking area",
+      "area_per_person_sqm": 3.7,
+      "input": "area"
+    },
+    {
+      "id": "mercantile-other",
+      "use": "Mercantile - other storeys",
+      "area_per_person_sqm": 5.6,
+      "input": "area"
+    },
+    {
+      "id": "manufacturing",
+      "use": "Industrial - manufacturing or process rooms",
+      "area_per_person_sqm": 4.6,
+      "input": "area"
+    },
+    {
+      "id": "warehouse-storage",
+      "use": "Industrial - storage spaces (warehouse)",
+      "area_per_person_sqm": 28.0,
+      "input": "area"
+    },
+    {
+      "id": "storage-garages",
+      "use": "Industrial - storage garages",
+      "area_per_person_sqm": 46.0,
+      "input": "area"
+    },
+    {
+      "id": "aircraft-hangars",
+      "use": "Industrial - aircraft hangars",
+      "area_per_person_sqm": 46.0,
+      "input": "area"
+    },
+    {
+      "id": "cleaning-repair",
+      "use": "Other - cleaning and repair goods",
+      "area_per_person_sqm": 4.6,
+      "input": "area"
+    },
+    {
+      "id": "kitchens",
+      "use": "Other - kitchens",
+      "area_per_person_sqm": 9.3,
+      "input": "area"
+    },
+    {
+      "id": "storage",
+      "use": "Other - storage",
+      "area_per_person_sqm": 46.0,
+      "input": "area"
+    },
+    {
+      "id": "public-corridors",
+      "use": "Other - public corridors intended for occupancies in addition to pedestrian travel",
+      "area_per_person_sqm": 3.7,
+      "input": "area"
+    }
+  ]
+}
